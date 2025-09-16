@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição para Feira de Profissões 2025</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e3f2fd; /* Azul claro para o fundo */
+        }
+
+        header, footer {
+            background-color: #003366; /* Azul escuro */
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        section {
+            margin: 20px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #003366; /* Azul escuro para o título */
+        }
+
+        fieldset {
+            border: 1px solid #003366; /* Azul escuro para as bordas */
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #003366; /* Azul escuro */
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .checkbox-group {
+            margin-bottom: 10px;
+        }
+
+        .checkbox-group input {
+            margin-right: 10px;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: #003366; /* Azul escuro */
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button[type="reset"] {
+            background-color: #dc3545; /* Vermelho para reset */
+        }
+
+        button:hover {
+            background-color: #001f33; /* Azul mais escuro para hover */
+        }
+
+        button[type="reset"]:hover {
+            background-color: #c82333; /* Vermelho mais escuro */
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            color: #003366; /* Azul escuro para o texto das colunas */
+        }
+
+        th, td {
+            color: #333;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        a {
+            color: #003366; /* Azul escuro para links */
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Feira de Profissões 2025</h1>
+        <nav>
+            <a href="index.html">Página Principal</a>
+        </nav>
+    </header>
+
+    <section>
+        <h1>Inscrição para Feira de Profissões 2025</h1>
+        <p>Você pode se inscrever para participar de palestras e workshops da Feira de Profissões 2025. Preencha o formulário abaixo para garantir sua vaga!</p>
+
+        <form method="post" action="#">
+            <fieldset>
+                <legend>Informações Pessoais</legend>
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" required minlength="5" maxlength="100" placeholder="Digite seu nome completo">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required placeholder="Digite seu e-mail">
+                </div>
+                
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="text" id="telefone" name="telefone" pattern="\(\d{2}\)\d{5}-\d{4}" title="Formato: (XX)XXXXX-XXXX" required placeholder="Exemplo: (11)98765-4321">
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" required minlength="10" placeholder="Escreva sua mensagem..."></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Escolhas</legend>
+                <div class="form-group">
+                    <label for="interesse">Área de Interesse</label>
+                    <select id="interesse" name="interesse" required>
+                        <option value="tecnologia">Tecnologia</option>
+                        <option value="saude">Saúde</option>
+                        <option value="educacao">Educação</option>
+                    </select>
+                </div>
+
+                <div class="checkbox-group">
+                    <label>Interesses</label>
+                    <input type="checkbox" id="workshops" name="interesses" value="workshops">
+                    <label for="workshops">Workshops</label>
+                    <input type="checkbox" id="palestras" name="interesses" value="palestras">
+                    <label for="palestras">Palestras</label>
+                    <input type="checkbox" id="networking" name="interesses" value="networking">
+                    <label for="networking">Networking</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Envio de Arquivo</legend>
+                <label for="arquivo">Envie suas perguntas ou sugestões (PDF)</label>
+                <input type="file" id="arquivo" name="arquivo" accept=".pdf">
+            </fieldset>
+
+            <button type="submit">Enviar Inscrição</button>
+            <button type="reset">Limpar Formulário</button>
+        </form>
+
+        <div>
+            <a href="#mensagem">Ir para a seção de mensagem</a>
+        </div>
+
+        <table>
+            <caption>Exemplos de Profissões e Palestras</caption>
+            <thead>
+                <tr>
+                    <th>Profissão</th>
+                    <th>Palestra</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Desenvolvedor de Software</td>
+                    <td>Carreiras na Tecnologia</td>
+                </tr>
+                <tr>
+                    <td>Médico</td>
+                    <td>O Futuro da Medicina</td>
+                </tr>
+                <tr>
+                    <td>Professor</td>
+                    <td>Inovação no Ensino</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Feira de Profissões</p>
+    </footer>
+
+</body>
+</html>
